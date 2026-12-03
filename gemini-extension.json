@@ -1,0 +1,5 @@
+{
+  "name": "technical-seo-skills",
+  "version": "1.2.1",
+  "description": "Technical SEO agent skills: crawl triage, indexing and canonicals, internal links, schema markup and Core Web Vitals from Screaming Frog and Search Console exports. In Claude, Ryze AI can pull Search Console data directly."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "L24",
+  "title": "Product Offer markup check",
+  "prompt": "What is missing from this Product Offer?",
+  "left_title": "Skill with saved HTML",
+  "right_title": "Local automated check",
+  "left_steps": [
+    "Save the product page source",
+    "Find the Product and Offer markup",
+    "Ask the skill to identify missing fields"
+  ],
+  "right_steps": [
+    "Run check_offer.py on the saved page",
+    "Read the exact missing field names"
+  ],
+  "left_note": "Fictional Day 22L Backpack product page.",
+  "right_note": "This check reads local HTML and checks Offer fields.",
+  "right_kind": "verified",
+  "result_title": "Offer 2 needs two fields",
+  "rows": [
+    [
+      "offers[1].price",
+      "Missing"
+    ],
+    [
+      "offers[1].priceCurrency",
+      "Missing"
+    ],
+    [
+      "After the example fix",
+      "Fields present"
+    ]
+  ],
+  "evidence": "README.md; skills/schema-markup-check/check_offer.py; examples/data/schema-day-22l.html",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "schema-day-22l.html"
+  ],
+  "left_origin": "Saved product page",
+  "left_target": "Attach page source",
+  "left_button": "Review Product Offer",
+  "right_actor": "Local schema checker",
+  "right_state": "Saved product HTML selected",
+  "right_button": "Check Offer fields",
+  "right_progress": "Reading the Offer markup",
+  "right_done": "Missing price and currency shown"
+}

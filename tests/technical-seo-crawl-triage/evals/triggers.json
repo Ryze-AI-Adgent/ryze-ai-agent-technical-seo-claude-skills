@@ -1,0 +1,67 @@
+{
+  "skill": "technical-seo-crawl-triage",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Screaming Frog found 214 issues on our site. Which ones do I fix first? I have the Internal export and Search Console pages.",
+    "Triage my site audit: crawl export attached (internal_html.csv) plus the Search Console Pages report for 28 days.",
+    "We crawled the shop and see 404s, redirect chains, noindex pages and long titles. What matters most?",
+    "Here is my crawler export. Give me a technical SEO fix list ordered by real Google clicks.",
+    "Our dev team has one sprint for SEO. From this Screaming Frog crawl, what are the 10 most urgent technical fixes?"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Write meta descriptions for our 20 product pages.",
+      "similar_because": "titles and descriptions are crawl checks",
+      "right_skill": "none"
+    },
+    {
+      "prompt": "Why is /tents/dome-2p/ not indexed? Search Console says it is excluded by a noindex tag.",
+      "similar_because": "indexing, noindex",
+      "right_skill": "indexing-canonical-check"
+    },
+    {
+      "prompt": "Which pages link to our 404s? I have the bulk inlinks export.",
+      "similar_because": "404s and links from a crawl",
+      "right_skill": "internal-link-audit"
+    },
+    {
+      "prompt": "Our LCP is 4.6 s on category pages in Search Console. What should we fix?",
+      "similar_because": "speed, technical SEO",
+      "right_skill": "core-web-vitals-report"
+    },
+    {
+      "prompt": "Find backlinks pointing to our deleted pages.",
+      "similar_because": "404s, links",
+      "right_skill": "none (backlink tools)"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; replace with a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set.",
+    "prompts": [
+      {
+        "prompt": "site audit tool spat out a 40-tab spreadsheet, where do i even start? exports attached (internal_all.csv, pages.csv)",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "After our redesign, what technical problems in this crawl cost us the most search traffic? Crawl and GSC pages attached.",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Is a 2.4 second response time in my crawl bad? I have the crawl export and the page's clicks.",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Write a blog post about technical SEO for beginners.",
+        "expected": "no_trigger"
+      },
+      {
+        "prompt": "Find keywords our competitor ranks for and we do not.",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}

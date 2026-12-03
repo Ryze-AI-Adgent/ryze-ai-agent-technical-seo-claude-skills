@@ -1,0 +1,15 @@
+Reason,URL,Last crawled
+Excluded by ‘noindex’ tag,https://www.example.com/tents/dome-2p/,2026-11-18
+Excluded by ‘noindex’ tag,https://www.example.com/cart/,2026-11-02
+Excluded by ‘noindex’ tag,https://www.example.com/account/login/,2026-10-29
+Alternate page with proper canonical tag,https://www.example.com/backpacks/trail-45l/,2026-11-16
+Duplicate without user-selected canonical,https://www.example.com/jackets/rain-shell/?color=red,2026-11-11
+Page with redirect,https://www.example.com/sleeping-bags/down-0c/,2026-11-14
+Page with redirect,https://www.example.com/old-sale/,2026-11-09
+Page with redirect,https://www.example.com/sale/,2026-11-09
+Not found (404),https://www.example.com/tents/tunnel-3p/,2026-11-17
+Server error (5xx),https://www.example.com/stoves/canister-mini/,2026-11-19
+Crawled - currently not indexed,https://www.example.com/blog/page/3/,2026-11-05
+Crawled - currently not indexed,https://www.example.com/returns/,2026-11-07
+Discovered - currently not indexed,https://www.example.com/tents/trekking-pole-2p/,
+Blocked by robots.txt,https://www.example.com/search?q=tent,

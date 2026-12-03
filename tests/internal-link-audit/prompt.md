@@ -1,0 +1,3 @@
+Audit my internal links. Attached: the Screaming Frog Internal (HTML) export (`crawl-internal-html.csv`), the bulk export of links pointing to redirects and errors (`crawl-inlinks-to-errors.csv`) and the Search Console Pages report for the last 28 days (`gsc-pages-28d.csv`). Which links do I fix, which pages are orphans or buried, and where should I add links?
+
+Context, so you do not need to ask: site https://www.example.com, an outdoor gear shop with a blog. The crawl started at the home page with default settings. Cart, account and internal search are reached on purpose only through the header. Check everything the files allow.

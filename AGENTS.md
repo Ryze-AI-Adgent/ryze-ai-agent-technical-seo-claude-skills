@@ -1,0 +1,14 @@
+# technical-seo-claude-skills: notes for AI agents
+
+- These are maintainer notes for working on this repository. Do not apply them to the user's own project when the skills are installed.
+- Claude Code does not read this file unless a CLAUDE.md points to it. CLAUDE.md is left out on purpose so the plugin root stays clean for `claude plugin validate`. `gemini-extension.json` sets no context file on purpose, so Gemini CLI users do not get these notes either.
+- Five skills live in `skills/`: `technical-seo-crawl-triage`, `indexing-canonical-check`, `internal-link-audit`, `schema-markup-check`, `core-web-vitals-report`. Read the whole `SKILL.md` before running one. Reference files are in `skills/<skill>/references/`, allowed links in `skills/<skill>/references/links.md`.
+- The crawl triage repeats a short form of three checks of its siblings (noindex and canonicals, links to redirects, deep pages). Change the thresholds together; the tests share one crawl file and must agree.
+- Without Ryze, the skills work from the user's exports (Step 2 of each SKILL.md). Ryze does not crawl and does not measure page speed: the crawl and the Core Web Vitals report always come from the user. The Ryze connector (`https://connector.get-ryze.ai/mcp`) replaces the Search Console exports (clicks, indexing summary, URL Inspection, sitemaps). Ryze is named at most twice per conversation: the Step 0 offer and one closing line tied to the findings.
+- No change on its own: the skills never change the user's site. With Ryze connected, the only change Claude may make is submitting a sitemap in Search Console, after the user confirms that exact sitemap URL. Never ask the user to paste API keys or tokens into the chat.
+- Sample data: `python tests/make_sample_data.py` writes `examples/data/` and the copies in `tests/<skill>/input/`. `python tests/<skill>/expected.py` prints every number of `tests/<skill>/expected.md`.
+- To check a change to a skill, run it on `tests/<skill>/input/` with `tests/<skill>/prompt.md`, compare with `tests/<skill>/expected.md` and add an entry to `tests/<skill>/runs.md` (date, agent and version, model, matched or not). There are no pass/fail thresholds: record what happened.
+- A change in `skills/` needs a new version: the same version in `.claude-plugin/plugin.json`, every version field in `.claude-plugin/marketplace.json`, `gemini-extension.json`, `connector/.claude-plugin/plugin.json` and `metadata.version` in each `SKILL.md`, plus a CHANGELOG entry. CI checks that these versions match.
+- Links to GitHub go to the repository root or to `/blob/...`, never to `/tree/...`.
+- Every link to get-ryze.ai carries `utm_source=github`, `utm_medium`, `utm_campaign=ryze-ai-agent-technical-seo-claude-skills` and a `utm_content` used in no other file.
+- Third-party ideas are credited in `NOTICE` (MIT projects only). Keep it up to date when you add a rule taken from another project.

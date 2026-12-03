@@ -1,0 +1,17 @@
+{
+  "title": "Technical SEO Claude skills",
+  "mode": "Local files / synthetic example",
+  "command": "python skills/schema-markup-check/check_offer.py examples/data/schema-day-22l.html",
+  "result": [
+    [
+      "green",
+      "Product: Day 22L Backpack"
+    ],
+    [
+      "green",
+      "offers[1]: missing price, priceCurrency"
+    ]
+  ],
+  "footer": "Verified stdout excerpt. Full command and sample files in README.",
+  "exit_code": 0
+}

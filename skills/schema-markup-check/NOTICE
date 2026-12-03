@@ -1,0 +1,57 @@
+Technical SEO Claude skills by Ryze AI
+Copyright (c) 2026 Ryze AI. Licensed under the MIT License (see LICENSE).
+
+The skills in this repository were written for this repository. Their rules and
+thresholds adapt ideas from the open-source skills below, all published under the
+MIT License. No file of those projects is included unchanged. The copyright notices
+and the MIT permission notice of each project are kept here, as their license asks.
+
+--------------------------------------------------------------------------------
+technical-seo-crawl-triage, core-web-vitals-report, schema-markup-check
+  Adapted from: AgriciDaniel/claude-seo, skills "seo-technical" and "seo-schema"
+  https://github.com/AgriciDaniel/claude-seo
+  Copyright (c) 2026 agricidaniel
+  Used: technical audit areas, fix tiers by urgency, the 3-click depth and
+  one-hop redirect rules of thumb, Core Web Vitals thresholds at the 75th
+  percentile (INP instead of FID), deprecated and limited schema types.
+
+indexing-canonical-check
+  Adapted from: kostja94/marketing-skills, skill "indexing" (skills/seo/technical/indexing)
+  https://github.com/kostja94/marketing-skills
+  Copyright (c) 2025 kostja94
+  Used: fix per Search Console indexing reason, noindex page types, page removal
+  choices (301, 404, 410, noindex), do not block noindex pages in robots.txt.
+
+internal-link-audit, schema-markup-check
+  Adapted from: coreyhaines31/marketingskills, skills "site-architecture" and "schema"
+  https://github.com/coreyhaines31/marketingskills
+  Copyright (c) 2025 Corey Haines
+  Used: no orphan pages, the 3-click rule, link important pages more often,
+  descriptive anchor text; expected schema types per page template.
+
+Search Console prioritisation by clicks follows the Ryze AI "seo-audit" skill
+(Copyright (c) 2026 Ryze AI, MIT).
+--------------------------------------------------------------------------------
+
+MIT License (applies to each project above, with its own copyright line)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The Google Search Console icon in the comparison animation comes from
+Simple Icons (CC0 1.0). See assets/features/anim/SIMPLE-ICONS-LICENSE-CC0.md.

@@ -1,0 +1,37 @@
+Type,Source,Destination,Anchor,Status Code,Status,Follow,Link Position
+Hyperlink,https://www.example.com/sleeping-bags/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/blog/winter-camping-checklist/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/blog/layering-guide/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/tents/dome-2p/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/tents/tunnel-4p/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/sleeping-bags/synthetic-5c/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/backpacks/trail-45l/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/backpacks/day-22l/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/jackets/rain-shell/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/jackets/down-hoodie/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/stoves/titanium-pot-set/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/blog/how-to-choose-a-tent/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/deals/,https://www.example.com/sleeping-bags/down-0c/,Down sleeping bag 0 C,301,Moved Permanently,TRUE,Content
+Hyperlink,https://www.example.com/tents/,https://www.example.com/tents/tunnel-3p/,Tunnel 3P tent,404,Not Found,TRUE,Content
+Hyperlink,https://www.example.com/tents/,https://www.example.com/tents/tunnel-3p/,Tunnel 3P tent,404,Not Found,TRUE,Content
+Hyperlink,https://www.example.com/blog/how-to-choose-a-tent/,https://www.example.com/tents/tunnel-3p/,Tunnel 3P tent,404,Not Found,TRUE,Content
+Hyperlink,https://www.example.com/blog/how-to-choose-a-tent/,https://www.example.com/tents/tunnel-3p/,Tunnel 3P tent,404,Not Found,TRUE,Content
+Hyperlink,https://www.example.com/tents/dome-2p/,https://www.example.com/tents/tunnel-3p/,Tunnel 3P tent,404,Not Found,TRUE,Content
+Hyperlink,https://www.example.com/tents/tunnel-4p/,https://www.example.com/tents/tunnel-3p/,Tunnel 3P tent,404,Not Found,TRUE,Content
+Hyperlink,https://www.example.com/backpacks/trail-45l/,https://www.example.com/tents/tunnel-3p/,Tunnel 3P tent,404,Not Found,TRUE,Content
+Hyperlink,https://www.example.com/blog/winter-camping-checklist/,https://www.example.com/tents/tunnel-3p/,Tunnel 3P tent,404,Not Found,TRUE,Content
+Hyperlink,https://www.example.com/sleeping-bags/synthetic-5c/,https://www.example.com/tents/tunnel-3p/,Tunnel 3P tent,404,Not Found,TRUE,Content
+Hyperlink,https://www.example.com/jackets/rain-shell/,https://www.example.com/tents/tunnel-3p/,Tunnel 3P tent,404,Not Found,TRUE,Content
+Hyperlink,https://www.example.com/stoves/titanium-pot-set/,https://www.example.com/tents/tunnel-3p/,Tunnel 3P tent,404,Not Found,TRUE,Content
+Hyperlink,https://www.example.com/,https://www.example.com/old-sale/,Sale,301,Moved Permanently,TRUE,Footer
+Hyperlink,https://www.example.com/blog/,https://www.example.com/old-sale/,Sale,301,Moved Permanently,TRUE,Footer
+Hyperlink,https://www.example.com/about/,https://www.example.com/old-sale/,Sale,301,Moved Permanently,TRUE,Footer
+Hyperlink,https://www.example.com/shipping/,https://www.example.com/old-sale/,Sale,301,Moved Permanently,TRUE,Footer
+Hyperlink,https://www.example.com/returns/,https://www.example.com/old-sale/,Sale,301,Moved Permanently,TRUE,Footer
+Hyperlink,https://www.example.com/contact/,https://www.example.com/old-sale/,Sale,301,Moved Permanently,TRUE,Footer
+Hyperlink,https://www.example.com/stoves/,https://www.example.com/stoves/canister-mini/,Canister Mini stove,500,Internal Server Error,TRUE,Content
+Hyperlink,https://www.example.com/stoves/titanium-pot-set/,https://www.example.com/stoves/canister-mini/,Canister Mini stove,500,Internal Server Error,TRUE,Content
+Hyperlink,https://www.example.com/blog/stove-fuel-guide/,https://www.example.com/stoves/canister-mini/,Canister Mini stove,500,Internal Server Error,TRUE,Content
+Hyperlink,https://www.example.com/blog/winter-camping-checklist/,https://www.example.com/stoves/canister-mini/,Canister Mini stove,500,Internal Server Error,TRUE,Content
+Hyperlink,https://www.example.com/tents/tunnel-4p/,https://www.example.com/stoves/canister-mini/,Canister Mini stove,500,Internal Server Error,TRUE,Content

@@ -1,0 +1,28 @@
+{
+  "name": "technical-seo",
+  "displayName": "Technical SEO Skills by Ryze AI",
+  "version": "1.2.1",
+  "description": "Technical SEO Claude skills: crawl triage, indexing and canonical check, internal link audit, schema markup check and Core Web Vitals report, from Screaming Frog and Search Console exports. Rank fixes using reported Search Console clicks. Add the ryze-connector plugin from the same marketplace and Claude reads your Search Console clicks, URL Inspection and sitemaps through Ryze AI, and submits a sitemap only after you confirm it.",
+  "author": {
+    "name": "Ryze AI",
+    "url": "https://www.get-ryze.ai/?utm_source=github&utm_medium=plugin&utm_campaign=ryze-ai-agent-technical-seo-claude-skills&utm_content=plugin_author"
+  },
+  "homepage": "https://www.get-ryze.ai/?utm_source=github&utm_medium=plugin&utm_campaign=ryze-ai-agent-technical-seo-claude-skills&utm_content=plugin_homepage",
+  "repository": "https://github.com/Ryze-AI-Adgent/ryze-ai-agent-technical-seo-claude-skills",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "technical-seo",
+    "seo",
+    "screaming-frog",
+    "google-search-console",
+    "core-web-vitals",
+    "schema-markup",
+    "internal-links",
+    "indexing",
+    "claude-skills",
+    "claude-code",
+    "agent-skills",
+    "ryze-ai"
+  ]
+}

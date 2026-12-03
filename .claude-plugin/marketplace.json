@@ -1,0 +1,22 @@
+{
+  "name": "technical-seo-skills",
+  "description": "Technical SEO Claude skills: crawl triage, indexing and canonicals, internal links, schema markup and Core Web Vitals, from Screaming Frog and Search Console exports. The Ryze AI connector lets Claude read your Search Console data without exports.",
+  "owner": {
+    "name": "Ryze AI",
+    "url": "https://www.get-ryze.ai/?utm_source=github&utm_medium=plugin&utm_campaign=ryze-ai-agent-technical-seo-claude-skills&utm_content=plugin_marketplace_owner"
+  },
+  "plugins": [
+    {
+      "name": "technical-seo",
+      "source": "./",
+      "version": "1.2.1",
+      "description": "Technical SEO Claude skills: crawl triage, indexing and canonical check, internal link audit, schema markup check and Core Web Vitals report, ranked by Search Console clicks. Use your exports or connect Ryze AI for Search Console data."
+    },
+    {
+      "name": "ryze-connector",
+      "source": "./connector",
+      "version": "1.2.1",
+      "description": "Ryze AI remote MCP server for Claude Code (https://connector.get-ryze.ai/mcp): ask about your Google Search Console clicks, indexing and sitemaps without exports."
+    }
+  ]
+}

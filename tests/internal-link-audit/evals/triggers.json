@@ -1,0 +1,62 @@
+{
+  "skill": "internal-link-audit",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Find orphan pages on my site. Crawl and Search Console pages attached.",
+    "Which internal links point to redirects or 404s, and on which pages are they?",
+    "Our best blog post is 5 clicks from the home page. How should we fix our internal linking?",
+    "Audit my internal links from this Screaming Frog crawl and the bulk export of inlinks to errors.",
+    "Which pages get Google clicks but have almost no internal links pointing to them?"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Find sites that could link to our winter camping checklist.",
+      "similar_because": "links",
+      "right_skill": "none (link building)"
+    },
+    {
+      "prompt": "Design the navigation and URL structure for our new shop.",
+      "similar_because": "site structure, links",
+      "right_skill": "none (site architecture planning)"
+    },
+    {
+      "prompt": "Why is this page not indexed?",
+      "similar_because": "orphans are often not indexed",
+      "right_skill": "indexing-canonical-check"
+    },
+    {
+      "prompt": "Give me a full technical SEO fix list from my crawl.",
+      "similar_because": "crawl export",
+      "right_skill": "technical-seo-crawl-triage"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; replace with a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set.",
+    "prompts": [
+      {
+        "prompt": "we renamed a bunch of product urls last year, are old links still pointing at redirects everywhere? bulk export attached",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "How deep are our pages? Crawl depth export attached, and the GSC pages report.",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Which pages should link to our new ultralight tent page?",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Analyse our backlink profile for toxic links.",
+        "expected": "no_trigger"
+      },
+      {
+        "prompt": "Write anchor text for an outreach email.",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}

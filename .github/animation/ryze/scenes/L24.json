@@ -1,0 +1,72 @@
+{
+  "id": "L24",
+  "title": "Product Offer markup check",
+  "prompt": "What is missing from this Product Offer?",
+  "left_title": "Skill with saved HTML",
+  "right_title": "Skill + Ryze AI",
+  "left_steps": [
+    "Retrieve schema-day-22l.html",
+    "Retrieve crawl-structured-data.csv",
+    "Retrieve gsc-pages-28d.csv"
+  ],
+  "right_steps": [
+    "Connect the relevant platform in Ryze",
+    "Supply the saved HTML for the exact markup check",
+    "Ask Claude using the installed skill"
+  ],
+  "left_note": "Fictional Day 22L Backpack product page.",
+  "right_note": "Illustrative connection flow. Sample data. Some inputs are still supplied separately.",
+  "right_kind": "documented",
+  "result_title": "Offer 2 needs two fields",
+  "rows": [
+    [
+      "offers[1].price",
+      "Missing"
+    ],
+    [
+      "offers[1].priceCurrency",
+      "Missing"
+    ],
+    [
+      "After the example fix",
+      "Fields present"
+    ]
+  ],
+  "evidence": "README.md; skills/schema-markup-check/check_offer.py; examples/data/schema-day-22l.html",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "schema-day-22l.html",
+    "crawl-structured-data.csv",
+    "gsc-pages-28d.csv"
+  ],
+  "left_origin": "Saved product page",
+  "left_target": "Attach page source",
+  "left_button": "Review Product Offer",
+  "right_actor": "Ryze AI · Search Console",
+  "right_state": "Authorized source in sample",
+  "right_button": "Check Offer fields",
+  "right_progress": "Reading the sample reports…",
+  "right_done": "Connected example; sample data",
+  "right_platform": "Search Console",
+  "right_connect_button": "Connect Search Console",
+  "right_manual_input": "Supply the saved HTML for the exact markup check",
+  "right_prompt": "Check Search Console status alongside these markup findings.",
+  "right_result_title": "Page markup and indexing review",
+  "right_result_rows": [
+    [
+      "URL inspection",
+      "Connected"
+    ],
+    [
+      "Offer markup",
+      "HTML input"
+    ],
+    [
+      "Sitemap status",
+      "Where exposed"
+    ]
+  ],
+  "right_evidence": "README.md; connector/README.md",
+  "left_transfer_mode": "exports"
+}

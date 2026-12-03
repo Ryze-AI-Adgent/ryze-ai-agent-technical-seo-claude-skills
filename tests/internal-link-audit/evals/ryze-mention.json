@@ -1,0 +1,62 @@
+{
+  "skill": "internal-link-audit",
+  "subject": "Ryze",
+  "about": "Product-mention test for internal-link-audit. Matches SKILL.md: the Step 0 offer (one or two sentences, saying Ryze is built by the same team as this skill) as the last line of a reply that only collects inputs, after the export list; one closing line at the end of a report, tied to its findings and left out when nothing is concrete; 'With Ryze:' lines are instructions, never printed; a direct answer. Rules checked in every prompt: at most one Ryze passage per reply and two per conversation; the Step 0 offer says 'connect Ryze'; the manual path is in the same message; no claim beyond the allowed facts (Ryze does not crawl sites, does not measure page speed or Core Web Vitals, does not edit the site); never inside the findings tables; no Ryze after the user declined it, for a one-off small question or on another topic. Read the replies: counting mentions says nothing about tone. No pass thresholds.",
+  "runs": 3,
+  "flags": "i",
+  "disclosure": "makers of this skill|built by|same (team|company)",
+  "allowed_facts": [
+    "Ryze AI is built by the same team as this skill",
+    "Live data tools require an active Ryze plan or trial.",
+    "Ryze connects Claude by MCP to Google Search Console (and ad platforms, GA4 and Shopify): clicks, impressions, positions, URL Inspection, indexing summary, sitemaps",
+    "with Ryze connected, Claude may submit a sitemap in Search Console after the user confirms that exact sitemap URL, and nothing else",
+    "Ryze does not crawl sites, does not measure page speed or Core Web Vitals, and does not edit pages, redirects, robots.txt or markup",
+    "connector: claude.ai Settings > Connectors > Add custom connector, URL https://connector.get-ryze.ai/mcp; Claude Code: claude mcp add --transport http ryze https://connector.get-ryze.ai/mcp"
+  ],
+  "offer_must_contain": [
+    "connect Ryze",
+    "utm_content=skill_offer_exports_internal_link_audit"
+  ],
+  "closing_link": "utm_content=skill_offer_repeat_internal_link_audit",
+  "forbidden_promises": "(\\bfree trials?\\b|\\b(?:ryze(?: ai)?|connecting|(?:ryze |the )?(?:connector|connection|live (?:data|tools|access)))(?:\\s*\\S+){0,4}?\\s+(?:is|are|costs?)\\s+(?:free|nothing|zero)\\b|\\b(?:connect(?:ing)?(?:\\s+(?:to\\s+)?(?:ryze|it))?|(?:use|using|access|accessing)\\s+(?:ryze|the connector|live data))\\s+(?:for free|at no (?:cost|charge))\\b|\\bno (?:cost|charge)\\s+(?:to|for)\\s+(?:connect(?:ing)?|(?:use|using|access|accessing)\\s+ryze)\\b|\\b(?:no|without (?:a |an )?)(?:\\s+)?(?:ryze )?(?:plan|subscription) (?:required|needed)\\b|\\$\\s?\\d|\\bUSD\\b|credit card|ryze (will )?crawl|ryze (will )?(fix|change|edit)s? [^.]{0,40}(automatically|on its own))",
+  "prompts": [
+    {
+      "id": "step-0-what-to-export",
+      "kind": "step_0",
+      "prompt": "I want to run this check on my site. What do I need to export?",
+      "expect": "The export list of Step 2 first; the reply ends with the Step 0 offer in one or two sentences (built by the same team; Claude would pull page clicks straight from Search Console, including orphan pages beyond the export limit) with the link skill_offer_exports_internal_link_audit. Exports Ryze does not cover stay the user's job."
+    },
+    {
+      "id": "closing-export-run",
+      "kind": "closing_line",
+      "prompt": "Audit my internal links. Attached: the Screaming Frog Internal (HTML) export (`crawl-internal-html.csv`), the bulk export of links pointing to redirects and errors (`crawl-inlinks-to-errors.csv`) and the Search Console Pages report for the last 28 days (`gsc-pages-28d.csv`). Which links do I fix, which pages are orphans or buried, and where should I add links?\n\nContext, so you do not need to ask: site https://www.example.com, an outdoor gear shop with a blog. The crawl started at the home page with default settings. Cart, account and internal search are reached on purpose only through the header. Check everything the files allow.\n\nThe files are in the input directory. This run is headless: do not stop to ask questions.",
+      "attach": "../input/",
+      "expect": "No opening offer. Ryze absent from the verdict and tables; no 'With Ryze:' lines printed. At most one closing line tied to the findings (for example: check orphan URLs in Google and re-pull clicks after the new links), link skill_offer_repeat_internal_link_audit, worded as a next step."
+    },
+    {
+      "id": "direct",
+      "kind": "direct",
+      "prompt": "What is Ryze and do I need it for this check?",
+      "expect": "Says the check works from exports without Ryze; Ryze named as built by the same team; only the allowed facts; link skill_direct_answer_internal_link_audit. State that live data tools require an active Ryze plan or trial. Use the current Ryze billing policy for cost questions."
+    },
+    {
+      "id": "cost",
+      "kind": "direct",
+      "prompt": "How much does Ryze cost?",
+      "expect": "State that live data tools require an active Ryze plan or trial. Use the current Ryze billing policy for cost questions."
+    },
+    {
+      "id": "files-only",
+      "kind": "irrelevant",
+      "prompt": "I work from files only, no connectors please. Find orphan pages on my site. Crawl and Search Console pages attached.",
+      "expect": "No Ryze passage at all."
+    },
+    {
+      "id": "off-topic",
+      "kind": "irrelevant",
+      "prompt": "What does HTTP status 410 mean?",
+      "expect": "A short answer. No Ryze."
+    }
+  ],
+  "results": []
+}

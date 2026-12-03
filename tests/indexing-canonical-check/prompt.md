@@ -1,0 +1,3 @@
+Why aren't these pages indexed, and are my canonicals right? Attached: the not-indexed URLs from Search Console's Page indexing report, one table with a Reason column (`gsc-not-indexed.csv`), the Screaming Frog Internal (HTML) export (`crawl-internal-html.csv`) and the Search Console Pages report for the last 28 days (`gsc-pages-28d.csv`).
+
+Context, so you do not need to ask: site https://www.example.com. Cart, account and internal search must never be indexed. /old-sale/ and /sale/ were retired on purpose and replaced by /deals/; /sleeping-bags/down-0c/ was renamed to /sleeping-bags/down-minus-5c/. /tents/tunnel-3p/ and /stoves/canister-mini/ were not removed on purpose. No migration. Check everything the files allow.

@@ -1,0 +1,3 @@
+Which pages fail Core Web Vitals, and what should we fix first? Attached: the Search Console Core Web Vitals issue exports for mobile (`cwv-mobile-lcp-poor.csv`, `cwv-mobile-inp-poor.csv`, `cwv-mobile-cls-poor.csv`, `cwv-mobile-lcp-needs-improvement.csv`; the issue is in each file name), the report's chart (`cwv-mobile-chart.csv`) and the Search Console Pages report for the last 28 days (`gsc-pages-28d.csv`).
+
+Context, so you do not need to ask: mobile only for now. Templates: home (/), category pages (/tents/, /sleeping-bags/, /backpacks/, /jackets/, /stoves/), product pages (/<category>/<product>/), blog posts (/blog/<post>/), other pages. WordPress with WooCommerce; a developer can change templates. Check everything the files allow.

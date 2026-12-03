@@ -1,0 +1,62 @@
+{
+  "skill": "schema-markup-check",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Is my schema markup correct? Screaming Frog structured data export attached.",
+    "Why don't my product pages show product details in Google? Here is the JSON-LD.",
+    "Search Console reports a missing field in Product snippets. What do I fix?",
+    "Check our structured data coverage per template: products, categories, blog posts.",
+    "Our FAQ rich results disappeared. Is our FAQPage markup broken?"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Write product descriptions for our tents.",
+      "similar_because": "product pages",
+      "right_skill": "none"
+    },
+    {
+      "prompt": "Generate an llms.txt for our site.",
+      "similar_because": "machine-readable site files",
+      "right_skill": "none"
+    },
+    {
+      "prompt": "Why is this product page not indexed?",
+      "similar_because": "product pages, Google",
+      "right_skill": "indexing-canonical-check"
+    },
+    {
+      "prompt": "Which pages get the most clicks?",
+      "similar_because": "Search Console",
+      "right_skill": "none"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; replace with a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set.",
+    "prompts": [
+      {
+        "prompt": "our theme update killed the stars in search?? structured data tab export attached",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Do I still need HowTo markup on my guides?",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Validate this JSON-LD block for a product page.",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Make our category pages load faster.",
+        "expected": "no_trigger"
+      },
+      {
+        "prompt": "Write meta titles for all products.",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}

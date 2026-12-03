@@ -1,0 +1,62 @@
+{
+  "skill": "core-web-vitals-report",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Which pages fail Core Web Vitals? Search Console CWV exports attached.",
+    "Search Console says 'LCP issue: longer than 4s (mobile)'. What should we fix first?",
+    "Our Poor URLs in the Core Web Vitals report went from 9 to 11. Which templates matter most?",
+    "Rank our Core Web Vitals issues by real traffic. I have the issue exports and the Pages report.",
+    "INP 520 ms on category pages, CLS 0.31 on blog posts. Where do we start?"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Run Lighthouse on my home page and give me the score.",
+      "similar_because": "page speed",
+      "right_skill": "none (lab test)"
+    },
+    {
+      "prompt": "Compress all images on my site.",
+      "similar_because": "speed",
+      "right_skill": "none"
+    },
+    {
+      "prompt": "My crawl shows a 2.4 s response time on one page. Is that a problem?",
+      "similar_because": "speed in a crawl",
+      "right_skill": "technical-seo-crawl-triage"
+    },
+    {
+      "prompt": "Fix the structured data errors on product pages.",
+      "similar_because": "technical SEO",
+      "right_skill": "schema-markup-check"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; replace with a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set.",
+    "prompts": [
+      {
+        "prompt": "gsc core web vitals report is all red on mobile, exports attached, what first?",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Is CLS of 0.18 on product pages good or bad?",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Our developer has two days for speed. Which template fails for the most visitors?",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "What is a good PageSpeed score?",
+        "expected": "no_trigger"
+      },
+      {
+        "prompt": "Set up a CDN for WordPress.",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}

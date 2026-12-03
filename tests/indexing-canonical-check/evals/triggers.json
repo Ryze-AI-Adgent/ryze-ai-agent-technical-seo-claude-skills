@@ -1,0 +1,62 @@
+{
+  "skill": "indexing-canonical-check",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Why isn't my page indexed? Search Console says 'Crawled - currently not indexed' for 40 URLs.",
+    "Search Console shows 'Alternate page with proper canonical tag' for our product page. Is that a problem?",
+    "Here are the Page indexing exports per reason and my crawl. Which not-indexed pages do I need to fix?",
+    "Google chose a different canonical than the one I set. What do I check?",
+    "Our 'Discovered - currently not indexed' count doubled. Exports attached."
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Our rankings dropped for 'down sleeping bag'. Why?",
+      "similar_because": "Search Console, pages",
+      "right_skill": "none (rank or content analysis)"
+    },
+    {
+      "prompt": "Triage my whole Screaming Frog crawl and tell me what to fix first.",
+      "similar_because": "crawl export, noindex, canonicals",
+      "right_skill": "technical-seo-crawl-triage"
+    },
+    {
+      "prompt": "Generate an XML sitemap for my site.",
+      "similar_because": "sitemaps, indexing",
+      "right_skill": "none"
+    },
+    {
+      "prompt": "Which pages link to my redirects?",
+      "similar_because": "redirects",
+      "right_skill": "internal-link-audit"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; replace with a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set.",
+    "prompts": [
+      {
+        "prompt": "gsc says excluded by noindex tag on a product that used to get lots of traffic. help",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Is it bad that our color variant URLs show up as duplicates without user-selected canonical?",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "We removed 30 products. 404 or redirect? They still show in the Page indexing report.",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Fix my CLS on blog posts.",
+        "expected": "no_trigger"
+      },
+      {
+        "prompt": "Write a robots.txt that blocks AI crawlers.",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}
